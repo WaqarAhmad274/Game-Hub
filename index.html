@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Game Hub 🔥</title>
+<style>
+/* ===== GLOBAL ===== */
+*{
+  margin:0; padding:0; box-sizing:border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+  background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+  color:white;
+  min-height:100vh;
+  background-attachment: fixed;
+}
+
+/* ===== HEADER ===== */
+header{
+  text-align:center;
+  padding:50px 20px;
+  background: rgba(15, 52, 96, 0.8);
+  backdrop-filter: blur(10px);
+  border-bottom: 3px solid #e94560;
+}
+header h1{
+  font-size:3em; 
+  margin-bottom:10px;
+  text-shadow: 0 0 15px #e94560;
+}
+header p{
+  font-size:1.2em;
+  color:#ccc;
+}
+
+/* ===== GAME GRID ===== */
+.games-grid{
+  display:grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap:25px;
+  padding:50px 20px;
+  max-width:1300px;
+  margin:0 auto;
+}
+
+/* ===== GAME CARD ===== */
+.game-card{
+  background: rgba(31, 64, 104, 0.7);
+  border-radius:20px;
+  padding:25px;
+  text-align:center;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+  backdrop-filter: blur(5px);
+}
+.game-card:hover{
+  transform: translateY(-12px) scale(1.03);
+  box-shadow: 0 15px 30px rgba(233,69,96,0.4);
+  border-color: #e94560;
+}
+
+.game-img{
+  font-size:6em;
+  margin-bottom:15px;
+  animation: float 3s ease-in-out infinite;
+}
+@keyframes float {
+ 0% { transform: translateY(0px); }
+ 50% { transform: translateY(-10px); }
+ 100% { transform: translateY(0px); }
+}
+
+.game-card h2{
+  margin:10px 0; 
+  color:#e94560;
+  font-size:1.6em;
+}
+.game-card p{
+  margin-bottom:20px; 
+  color:#ddd; 
+  min-height:50px;
+  font-size:1em;
+}
+
+/* ===== BUTTON ===== */
+.btn{
+  display:inline-block;
+  padding:14px 30px;
+  background: linear-gradient(90deg, #e94560, #ff6b81);
+  color:white;
+  text-decoration:none;
+  border-radius:10px;
+  font-weight:bold;
+  font-size:1.1em;
+  transition: all 0.3s;
+  box-shadow: 0 5px 15px rgba(233,69,96,0.3);
+}
+.btn:hover{
+  background: linear-gradient(90deg, #ff6b81, #e94560);
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(233,69,96,0.5);
+}
+
+/* ===== FOOTER ===== */
+footer{
+  text-align:center; 
+  padding:30px 20px; 
+  background: rgba(15, 52, 96, 0.8);
+  margin-top:40px;
+  border-top: 2px solid #e94560;
+}
+footer p{color:#aaa;}
+
+/* ===== MOBILE ===== */
+@media(max-width:600px){
+  header h1{font-size:2em;}
+  .game-img{font-size:4em;}
+  .games-grid{padding:30px 15px;}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>🎮 My Game Hub 🎮</h1>
+  <p>Play Free Games with friends <br>
+     chat with friends <br> 
+     create rooms and challenge <br>
+     more games coming
+  </p>
+</header>
+
+<div class="games-grid">
+
+  <!-- GAME CARD 1: CUP SHUFFLE -->
+  <div class="game-card">
+    <div class="game-img">🏎️</div>
+    <h2>Car Racing Online</h2>
+    <p>online car racing with friends and in game chat features</p>
+    <a href="CarRacing/index.html" class="btn">Play Now</a>
+  </div>
+
+  <!-- GAME CARD 2: TIC TAC TOE -->
+  <div class="game-card">
+    <div class="game-img">❌</div>
+    <h2>Tic Tac Toe</h2>
+    <p>Classic 2 Player Game. Best of 5! Challenge your friends.</p>
+    <a href="TicTacToe/index.html" class="btn">Play Now</a>
+  </div>
+
+  <!-- GAME CARD 3: SNAKE -->
+  <div class="game-card">
+    <div class="game-img">🦆</div>
+    <h2>Bird Hunt Online</h2>
+    <p>simple bird hunt game.challenge your friends and play.in game chat available</p>
+    <a href="BirdHunt/index.html" class="btn">Play Now</a>
+  </div>
+
+  <!-- GAME CARD 4: COMING SOON -->
+  <div class="game-card">
+    <div class="game-img">🔒</div>
+    <h2>Word Chain</h2>
+    <p>Pashto/Urdu word game. Last letter becomes first. Coming Soon!</p>
+    <a href="#" class="btn" style="background:#555; cursor:not-allowed;">Coming Soon</a>
+  </div>
+
+</div>
+
+<footer>
+  <p>Made with ❤️ in Hangu | © 2026 My Game Hub</p>
+</footer>
+
+</body>
+</html>
